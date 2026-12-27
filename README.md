@@ -1,7 +1,7 @@
 # simple-interest-calculator
 #inputs
-principal amount
-time
+principal amount(P)
+time(T)
 
 #example
 principal -1000
